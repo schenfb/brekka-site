@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
-  <title id="t">Brekka. We take enterprise AI from pilot to production.</title>
+  <title id="t">Brekka AI. We take enterprise AI from pilot to production.</title>
   <rect width="1200" height="630" fill="#14171A"/>
 
   <!-- Diagram grammar: outlined node = stage, copper filled node = production
@@ -17,7 +17,7 @@
     <rect width="32" height="32" rx="7" fill="#EFEDE7"/>
     <path fill="#14171A" fill-rule="evenodd" d="M9 7H17A4.75 4.75 0 0 1 20 15.4A5.25 5.25 0 0 1 18 25H9ZM13 10.6V14H16.6A1.7 1.7 0 0 0 16.6 10.6ZM13 17.6V21.4H17.4A1.9 1.9 0 0 0 17.4 17.6Z"/>
   </g>
-  <text x="154" y="118" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#EFEDE7">Brekka</text>
+  <text x="154" y="118" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#EFEDE7">Brekka AI</text>
 
   <!-- Headline -->
   <g font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'Noto Serif', 'Liberation Serif', 'DejaVu Serif', serif" font-size="56" font-weight="400" letter-spacing="-1" fill="#EFEDE7">
